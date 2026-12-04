@@ -1,13 +1,15 @@
+% Ãœlesanne Janno Ãµpikust
+
 clear
-% Q on juhtme soojusvõimsus pikkusühiku kohta [W/m]
+% Q on juhtme soojusvÃµimsus pikkusÃ¼hiku kohta [W/m]
 Q = 42;
 % kappa on isolatsioonikihi soojusjuhtivus [W/(m*K)]
 kappa = 0.19;
-% k on konvektiivne soojusülekande kordaja [m^2*K/W]
+% k on konvektiivne soojusÃ¼lekande kordaja [m^2*K/W]
 k = 0.035;
-% T_out on välistemperatuur [K]
+% T_out on vÃ¤listemperatuur [K]
 T_out = 28.85+273;
-% r on (ilma isolatsioonita) juhtme ristlõike raadius [m]
+% r on (ilma isolatsioonita) juhtme ristlÃµike raadius [m]
 r = 4*10^-3;
 f=@(x)Q./(2.*pi).*(1./kappa.*sqrt((r+x)./r).*log((r+x)./r)...
     +k./(r+x))+T_out;
