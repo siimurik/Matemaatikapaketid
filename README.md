@@ -1,6 +1,6 @@
 # Matemaatikapaketid
 
-Siit leiad GNU Octave’i numbriliste meetodite harjutused, Mathematica töövihikud ning kodutööde lahendused PDF-ina. Teise kodutöö põhjal saab sama ülesannet uurida kolmel kujul: lugeda mahuti ruumala valemite tuletust, jälgida arvutust Mathematicas ja katsetada tulemust Pythonis.
+Siit leiad GNU Octave’i/MATLABi numbriliste meetodite harjutused, Mathematica töövihikud ning kodutööde lahendused PDF-ina. Teise kodutöö põhjal saab sama ülesannet uurida kolmel kujul: lugeda mahuti ruumala valemite tuletust, jälgida arvutust Mathematicas ja katsetada tulemust Pythonis.
 
 ## Kodutööd
 
