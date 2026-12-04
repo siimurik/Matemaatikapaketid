@@ -1,3 +1,5 @@
+# Mati Väljase Wolfram Mathematica osa
+
 Ülesanne 1
 P = {-2,3,-2};
 tasand=x-3y+2z-3;
