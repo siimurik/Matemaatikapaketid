@@ -13,7 +13,7 @@ Siit leiad GNU Octave’i/MATLABi numbriliste meetodite harjutused, Mathematica 
 
 Töövihiku (`.nb`) arvutuste kordamiseks ava see Wolfram Mathematicas ja käivita lahtrid algusest peale klahvidega **Shift + Enter**. PDF-ist saab jälgida ka varem arvutatud tulemusi. Esimese kodutöö sisendandmeid loetakse veebifailist `vruut.txt`, mille aadress on lahenduse esimeses lahtris.
 
-## Numbrilised meetodid GNU Octave’is
+## Numbrilised meetodid MATLAB’is
 
 [GNU Octave’i harjutuste kaustas](GNU%20Octave%20failid/) tähistab failinimes `yl_C_3.m` täht ülesanderühma ja arv ülesande numbrit.
 
